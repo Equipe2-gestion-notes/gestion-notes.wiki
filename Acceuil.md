@@ -1,6 +1,37 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Bienvenue sur le Wiki de Gestion Notes</span></h1><h2><span>1. Présentation du projet</span></h2><p><strong><span>Gestion Notes</span></strong><span> est une application développée en Python dans le cadre d'un travail collaboratif universitaire.</span></p><p><span>Son objectif est de faciliter la gestion des notes des étudiants, le calcul des moyennes, le classement et l'affichage des résultats académiques.</span></p><p><span>Le projet est développé collectivement à l'aide de Git et GitHub afin de mettre en pratique les méthodes de travail collaboratif et les bonnes pratiques de développement logiciel.</span></p><h2><span>2. Objectifs du projet</span></h2><p><span>Le projet vise à :</span></p><ul><li><p><span>Automatiser le calcul des moyennes des étudiants.</span></p></li><li><p><span>Classer les étudiants selon leurs résultats.</span></p></li><li><p><span>Gérer les mentions académiques.</span></p></li><li><p><span>Identifier les étudiants admis et ajournés.</span></p></li><li><p><span>Permettre l'exportation des résultats.</span></p></li><li><p><span>Fournir une interface utilisateur pour faciliter la consultation des résultats.</span></p></li><li><p><span>Garantir la fiabilité des calculs grâce aux tests automatisés.</span></p></li></ul><h2><span>3. Fonctionnalités du projet</span></h2><p><span>Le projet comprend notamment :</span></p><ul><li><p><span>Le traitement des données des étudiants à partir de fichiers CSV.</span></p></li><li><p><span>Le calcul des moyennes.</span></p></li><li><p><span>Le classement des étudiants.</span></p></li><li><p><span>L'attribution des mentions.</span></p></li><li><p><span>L'affichage des résultats dans le terminal.</span></p></li><li><p><span>L'exportation des résultats.</span></p></li><li><p><span>Le développement d'une interface Web avec Streamlit.</span></p></li></ul><p><span>Certaines fonctionnalités sont encore en cours de développement.</span></p><h2><span>4. Technologies utilisées</span></h2>
+# Bienvenue sur le Wiki de Gestion Notes
+
+## 1. Présentation du projet
+
+**Gestion Notes** est une application développée en Python dans le cadre d'un travail collaboratif universitaire.Son objectif est de faciliter la gestion des notes des étudiants, le calcul des moyennes, le classement et l'affichage des résultats académiques.
+
+Le projet est développé collectivement à l'aide de Git et GitHub afin de mettre en pratique les méthodes de travail collaboratif et les bonnes pratiques de développement logiciel.
+
+## 2. Objectifs du projet
+
+Le projet vise à :
+
+- Automatiser le calcul des moyennes des étudiants.
+- Classer les étudiants selon leurs résultats.
+- Gérer les mentions académiques.
+- Identifier les étudiants admis et ajournés.
+- Permettre l'exportation des résultats.
+- Fournir une interface utilisateur pour faciliter la consultation des résultats.
+- Garantir la fiabilité des calculs grâce aux tests automatisés.
+## 3. Fonctionnalités du projet
+
+Le projet comprend notamment :
+
+- Le traitement des données des étudiants à partir de fichiers CSV.
+- Le calcul des moyennes.
+- Le classement des étudiants.
+- L'attribution des mentions.
+- L'affichage des résultats dans le terminal.
+- L'exportation des résultats.
+- Le développement d'une interface Web avec Streamlit.
+Certaines fonctionnalités sont encore en cours de développement.
+
+## 4. Technologies utilisées
+
 Technologie | Utilisation
 -- | --
 Python | Développement de l'application
@@ -10,6 +41,24 @@ Streamlit | Interface Web
 Pytest | Tests automatisés
 GitHub Actions | Automatisation de l'intégration continue
 
-<h2><span>5. Organisation du dépôt</span></h2><p><span>Le dépôt est organisé autour des principaux répertoires suivants :</span></p><ul><li><p><code><span>gestion_notes/</span></code><span> : logique métier et fonctionnalités principales.</span></p></li><li><p><code><span>interface/</span></code><span> : interface utilisateur Web.</span></p></li><li><p><code><span>donnees/</span></code><span> : fichiers de données utilisés pour les essais.</span></p></li><li><p><code><span>tests/</span></code><span> : tests automatisés.</span></p></li><li><p><code><span>outils/</span></code><span> : scripts et outils d'administration du projet.</span></p></li><li><p><code><span>site/</span></code><span> : ressources liées au site du projet.</span></p></li></ul><h2><span>6. Organisation du travail collaboratif</span></h2><p><span>Le développement est organisé autour d'une organisation GitHub et d'un dépôt partagé.</span></p><p><span>Les membres de l'équipe travaillent sur des branches dédiées et proposent leurs modifications à travers des Pull Requests.</span></p><p><span>Chaque Pull Request doit être examinée et approuvée par un autre membre avant son intégration, conformément aux règles de protection du dépôt.</span></p><p><span>Le suivi des tâches est assuré à l'aide des GitHub Issues et du tableau GitHub Projects.</span></p><h2><span>7. Documentation</span></h2><p><span>Ce Wiki est organisé en plusieurs pages :</span></p><ul><li><p><strong><span>Accueil</span></strong><span> : présentation générale du projet.</span></p></li><li><p><strong><span>Installation</span></strong><span> : procédure d'installation et de lancement sous Windows, Linux et macOS.</span></p></li><li><p><strong><span>Conventions de l'équipe</span></strong><span> : règles de collaboration et de développement.</span></p></li><li><p><strong><span>Journal des incidents</span></strong><span> : historique des problèmes rencontrés et de leurs résolutions.</span></p></li></ul><h2><span>8. Dépôt du projet</span></h2><p><span>Dépôt GitHub : </span><a href="https://github.com/Equipe2-gestion-notes/gestion-notes"><span>https://github.com/Equipe2-gestion-notes/gestion-notes</span></a></p><div><hr></div><p><em><span>Ce Wiki a pour objectif de faciliter la compréhension, l'installation, l'utilisation et la maintenance du projet Gestion Notes.</span></em></p><!--EndFragment-->
-</body>
-</html>
+## 5. Organisation du dépôt
+
+Le dépôt est organisé autour des principaux répertoires suivants :
+
+gestion_notes/ : logique métier et fonctionnalités principales.interface/ : interface utilisateur Web.donnees/ : fichiers de données utilisés pour les essais.tests/ : tests automatisés.outils/ : scripts et outils d'administration du projet.site/ : ressources liées au site du projet.## 6. Organisation du travail collaboratif
+
+Le développement est organisé autour d'une organisation GitHub et d'un dépôt partagé.
+
+Les membres de l'équipe travaillent sur des branches dédiées et proposent leurs modifications à travers des Pull Requests.
+
+Chaque Pull Request doit être examinée et approuvée par un autre membre avant son intégration, conformément aux règles de protection du dépôt.
+
+Le suivi des tâches est assuré à l'aide des GitHub Issues et du tableau GitHub Projects.
+
+## 7. Documentation
+
+Ce Wiki est organisé en plusieurs pages :
+
+**Accueil** : présentation générale du projet.**Installation** : procédure d'installation et de lancement sous Windows, Linux et macOS.**Conventions de l'équipe** : règles de collaboration et de développement.**Journal des incidents** : historique des problèmes rencontrés et de leurs résolutions.## 8. Dépôt du projet
+
+Dépôt GitHub : [https://github.com/Equipe2-gestion-notes/gestion-notes](https://github.com/Equipe2-gestion-notes/gestion-notes)*Ce Wiki a pour objectif de faciliter la compréhension, l'installation, l'utilisation et la maintenance du projet Gestion Notes.*
