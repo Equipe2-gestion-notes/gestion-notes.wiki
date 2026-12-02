@@ -53,15 +53,28 @@ Versionnés dans `.githooks/`, activés par chaque membre avec `git config core.
 
 Un hook se contourne avec `--no-verify` : la CI refait donc la vérification des messages sur chaque pull request. Le fichier `.gitattributes` force les fins de ligne Unix (LF) sur les hooks pour qu'ils fonctionnent aussi sous Windows.
 
+## Démarrer une tâche
+
+```bash
+git switch develop
+git pull                                  # partir d'un develop à jour
+git switch -c feature/<n°>-<sujet>        # ex. feature/15-export-json
+# ... modifications, commits atomiques ...
+git push -u origin feature/<n°>-<sujet>
+```
+
 ## Pull requests et revues
 
 1. S'assigner l'issue et passer sa carte en « En cours » sur le tableau Projects.
 2. Créer la branche depuis un `develop` à jour, committer, nettoyer, pousser.
 3. Ouvrir la pull request vers `develop` (sauf `release/` et `hotfix/` vers `main`), avec `Closes #<n°>` dans la description. Passer la carte en « En revue ».
 4. Signaler dans la description si un outil d'IA a été utilisé.
-5. Un **autre membre** relit pour de vrai : commentaires sur les lignes, questions, puis *Approve* ou *Request changes*.
+5. Un **autre membre** relit pour de vrai : commentaires sur les lignes, questions, puis *Approve* ou *Request changes*. L'auteur ne peut pas approuver sa propre PR.
 6. La CI (pytest, ruff, messages de commit) doit être verte.
-7. Fusion par **merge commit** pour garder la branche visible dans l'historique. L'issue se ferme toute seule et la carte passe en « Terminé ».
+7. Fusion par **merge commit** pour garder la branche visible dans l'historique. La carte passe en « Terminé ».
+8. Fermer l'issue : `Closes #<n°>` ne ferme l'issue automatiquement que lors d'une fusion dans la branche par défaut (`main`). Pour une PR vers `develop`, on ferme l'issue à la main en citant la PR.
+
+Ce que vérifie le relecteur : les fichiers modifiés un par un, que le code fait ce que demande l'issue, que des tests couvrent le changement, que les messages de commit respectent la convention, et qu'aucun fichier inutile ou secret n'est ajouté. Les remarques sont traitées avant la fusion.
 
 ## Conflits
 
